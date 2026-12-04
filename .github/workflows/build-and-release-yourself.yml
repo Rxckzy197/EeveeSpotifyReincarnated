@@ -3,12 +3,12 @@ name: Create IPA Packages
 on:
   workflow_dispatch:
     inputs:
-      ipa_url:
+      ipa_url: https://armconverter.com/decryptedappstore/download/324684580/com.spotify.client/894966274?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxNDQzMTg5OSIsImlhdCI6MTc5NjM5OTgyMSwiZXhwIjoxNzk2NDEwNjIxLCJhcHBpZCI6MzI0Njg0NTgwLCJhcHB2ZXIiOiI4OTQ5NjYyNzQifQ.Tso9bEc98JGN3V61__woyVsCbeDx_AIN-1fjkc7ScHE
         description: "URL to a decrypted Spotify IPA"
         default: ""
         required: true
         type: string
-      tweak_url:
+      tweak_url: https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/download/7.5.1/com.eevee.spotify_7.5.1_iphoneos-arm64.deb
         description: "URL to a prebuilt EeveeSpotify .deb"
         default: ""
         required: true
